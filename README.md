@@ -1,56 +1,99 @@
 # agentic-prompting
 
-Use this skill to design, audit, refine, and operate prompts for autonomous agents, orchestrators, worker agents, evaluator loops, coding agents, research agents, tool-using systems, and OpenClaw/Hermes-style agent harnesses.
-
-## Overview
-
-This repository packages **Agentic Prompting** as a reusable skill and reference for building, auditing, and operating autonomous agents. It is aimed at:
-
-- autonomous agents
-- orchestrators and workers
-- evaluator loops
-- coding agents
-- research agents
-- Hermes/OpenClaw-style tool-using harnesses
-
-The core framing is simple:
+Reusable agentic prompting skill for autonomous agents, orchestrators, worker agents, evaluator loops, coding agents, research agents, and Hermes/OpenClaw-style tool-using systems.
 
 > Chat prompting asks for one good answer. Agentic prompting defines an operating system for multi-step work.
 
-## Repository Contents
+## What this repo is
 
-- `SKILL.md` — the full reusable skill
-- `README.md` — repo overview and usage
+This repository packages a large, reusable prompting skill that helps agents:
 
-## Use Cases
+- stay in scope
+- keep working until done
+- use tools correctly
+- recover from failures
+- verify before claiming success
+- hand off work cleanly between orchestrators, workers, builders, and evaluators
 
-Use this skill to:
+The canonical source is `SKILL.md`.
 
-- design strong prompts
-- refine weak prompts
-- create autonomous system prompts
-- define tool-use rules
-- build orchestrator/worker handoffs
-- create evaluator loops
-- improve completion criteria and verification rules
+The `docs/` folder gives cleaner entry points for faster navigation.
 
-## Quick Start
+## Repository structure
 
-1. Read `SKILL.md`.
-2. Copy the relevant prompt template or section.
-3. Adapt the role, goal, context, constraints, tool rules, and completion criteria to your agent.
-4. Keep context lean and verify before claiming success.
+- `SKILL.md` — full source skill
+- `docs/quickstart.md` — fastest way to apply the skill
+- `docs/template-library.md` — reusable prompt templates
+- `docs/orchestration-and-evaluation.md` — orchestrator/worker/evaluator guidance
+- `docs/skill-structure.md` — map of the full skill and where to look
+- `examples/` — ready-to-copy prompt examples
+- `LICENSE` — MIT license
 
-## Recommended Sections
+## Quick start
 
-- Universal Prompt Formula
-- Autonomous Agent System Prompt Template
-- ReAct + Reflexion Execution Loop
-- Tool Specification Pattern
-- Multi-Agent Orchestration
-- Evaluator Loop Pattern
-- Ready-to-Use Autonomous Agent Prompt
+### 1. Read the short path first
 
-## License
+Start here if you want the fastest useful route:
 
-No license file has been added yet. Add one before broad public reuse if needed.
+- `docs/quickstart.md`
+- `docs/template-library.md`
+- `examples/autonomous-agent-system-prompt.md`
+
+### 2. Use the right artifact for the job
+
+- Need a general prompt structure? → `docs/template-library.md`
+- Need an autonomous system prompt? → `examples/autonomous-agent-system-prompt.md`
+- Need orchestrator / worker handoffs? → `docs/orchestration-and-evaluation.md`
+- Need evaluator loops? → `examples/evaluator-prompt.md`
+- Need to convert rough notes into a clean prompt? → `examples/rough-notes-to-prompt.md`
+- Need the full reference? → `SKILL.md`
+
+### 3. Adapt, do not cargo-cult
+
+For best results, customize:
+
+- role
+- goal
+- context
+- constraints
+- tool rules
+- clarification policy
+- verification rules
+- completion criteria
+
+## Core ideas
+
+The skill pushes a few strong defaults:
+
+- outcome over procedure
+- context engineering over clever wording
+- just-in-time context over dumping everything into prompt history
+- explicit tool boundaries
+- verification before final delivery
+- autonomous execution with clear stop conditions
+
+## Best use cases
+
+Use this repo when you want to:
+
+- design a stronger prompt
+- improve a weak or generic prompt
+- build a reliable autonomous agent system prompt
+- define tool rules for a harness or plugin
+- build orchestrator / worker handoffs
+- set up builder / evaluator repair loops
+- make a coding or research agent more reliable
+
+## Recommended reading order
+
+1. `docs/quickstart.md`
+2. `docs/template-library.md`
+3. `docs/orchestration-and-evaluation.md`
+4. `examples/`
+5. `SKILL.md`
+
+## Notes
+
+- `SKILL.md` is the authoritative source in this repo.
+- The `docs/` files are curated entry points and summaries, not replacements.
+- MIT was added as the default repo license for broad reuse.
