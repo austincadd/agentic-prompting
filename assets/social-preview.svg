@@ -1,0 +1,29 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#151B34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="190" y1="130" x2="1040" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6F42C1"/>
+      <stop offset="0.5" stop-color="#2AA8D2"/>
+      <stop offset="1" stop-color="#63E6BE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" rx="32" fill="url(#bg)"/>
+  <rect x="56" y="56" width="1168" height="528" rx="28" stroke="rgba(255,255,255,0.12)" fill="rgba(255,255,255,0.02)"/>
+  <circle cx="170" cy="132" r="8" fill="#63E6BE"/>
+  <circle cx="198" cy="132" r="8" fill="#2AA8D2"/>
+  <circle cx="226" cy="132" r="8" fill="#6F42C1"/>
+  <text x="84" y="220" fill="white" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="700">agentic-prompting</text>
+  <text x="84" y="286" fill="#C7D2FE" font-family="Inter, Arial, sans-serif" font-size="28">Reusable prompting system for autonomous agents, orchestrators,</text>
+  <text x="84" y="324" fill="#C7D2FE" font-family="Inter, Arial, sans-serif" font-size="28">workers, evaluators, coding agents, and research agents.</text>
+  <rect x="84" y="384" width="258" height="54" rx="27" fill="rgba(111,66,193,0.18)" stroke="#6F42C1"/>
+  <text x="117" y="418" fill="#E9D8FD" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Outcome over procedure</text>
+  <rect x="360" y="384" width="280" height="54" rx="27" fill="rgba(42,168,210,0.18)" stroke="#2AA8D2"/>
+  <text x="392" y="418" fill="#CFFAFE" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Just-in-time context</text>
+  <rect x="658" y="384" width="244" height="54" rx="27" fill="rgba(99,230,190,0.18)" stroke="#63E6BE"/>
+  <text x="692" y="418" fill="#D1FAE5" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Verify before ship</text>
+  <text x="84" y="508" fill="url(#accent)" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Prompt engineering → context engineering → agent operating system</text>
+  <text x="84" y="560" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="22">github.com/austincadd/agentic-prompting</text>
+</svg>

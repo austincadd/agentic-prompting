@@ -1,0 +1,15 @@
+site_name: agentic-prompting
+site_description: Reusable agentic prompting skill for autonomous agents, orchestrators, workers, and evaluator loops.
+site_url: https://github.com/austincadd/agentic-prompting
+repo_url: https://github.com/austincadd/agentic-prompting
+repo_name: austincadd/agentic-prompting
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - Template Library: template-library.md
+  - Orchestration and Evaluation: orchestration-and-evaluation.md
+  - Skill Structure: skill-structure.md
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true

@@ -1,8 +1,15 @@
 # agentic-prompting
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
+![Prompting](https://img.shields.io/badge/focus-agentic%20prompting-6f42c1)
+![Audience](https://img.shields.io/badge/for-autonomous%20agents-0a7ea4)
+![Status](https://img.shields.io/badge/status-ready%20to%20use-brightgreen)
+
 Reusable agentic prompting skill for autonomous agents, orchestrators, worker agents, evaluator loops, coding agents, research agents, and Hermes/OpenClaw-style tool-using systems.
 
 > Chat prompting asks for one good answer. Agentic prompting defines an operating system for multi-step work.
+
+![Agentic Prompting Social Preview](assets/social-preview.svg)
 
 ## What this repo is
 
@@ -17,29 +24,17 @@ This repository packages a large, reusable prompting skill that helps agents:
 
 The canonical source is `SKILL.md`.
 
-The `docs/` folder gives cleaner entry points for faster navigation.
+The `docs/` folder gives cleaner entry points for faster navigation, and `examples/` gives ready-to-copy starting points.
 
-## Repository structure
+## Fastest path
 
-- `SKILL.md` — full source skill
-- `docs/quickstart.md` — fastest way to apply the skill
-- `docs/template-library.md` — reusable prompt templates
-- `docs/orchestration-and-evaluation.md` — orchestrator/worker/evaluator guidance
-- `docs/skill-structure.md` — map of the full skill and where to look
-- `examples/` — ready-to-copy prompt examples
-- `LICENSE` — MIT license
+If you want the shortest route to something usable, read these in order:
 
-## Quick start
+1. `docs/quickstart.md`
+2. `docs/template-library.md`
+3. `examples/autonomous-agent-system-prompt.md`
 
-### 1. Read the short path first
-
-Start here if you want the fastest useful route:
-
-- `docs/quickstart.md`
-- `docs/template-library.md`
-- `examples/autonomous-agent-system-prompt.md`
-
-### 2. Use the right artifact for the job
+## Use the right file for the job
 
 - Need a general prompt structure? → `docs/template-library.md`
 - Need an autonomous system prompt? → `examples/autonomous-agent-system-prompt.md`
@@ -48,18 +43,37 @@ Start here if you want the fastest useful route:
 - Need to convert rough notes into a clean prompt? → `examples/rough-notes-to-prompt.md`
 - Need the full reference? → `SKILL.md`
 
-### 3. Adapt, do not cargo-cult
+## Quick example
 
-For best results, customize:
+Here is a compact autonomous-agent prompt you can adapt immediately:
 
-- role
-- goal
-- context
-- constraints
-- tool rules
-- clarification policy
-- verification rules
-- completion criteria
+```md
+# Role
+You are an autonomous execution agent.
+
+# Goal
+Complete the user's requested task end-to-end.
+
+# Context
+- Use the provided files, logs, and repository.
+- Read only what is needed for the current step.
+
+# Constraints
+- Do not invent facts, files, outputs, or results.
+- Do not expand scope beyond the requested deliverable.
+- Ask before destructive, public, credentialed, or shared-infrastructure actions.
+
+# Tool Rules
+- Use tools when they materially improve accuracy or verification.
+- Choose the narrowest tool that fits the job.
+- If a tool fails, try one safe alternate path before stopping.
+
+# Completion Criteria
+Done means:
+- the deliverable exists
+- the result was verified or limitations were documented
+- the final response includes what changed, what was verified, and what remains
+```
 
 ## Core ideas
 
@@ -71,6 +85,19 @@ The skill pushes a few strong defaults:
 - explicit tool boundaries
 - verification before final delivery
 - autonomous execution with clear stop conditions
+
+## Repository structure
+
+- `SKILL.md` — full source skill
+- `docs/index.md` — docs landing page
+- `docs/quickstart.md` — fastest way to apply the skill
+- `docs/template-library.md` — reusable prompt templates
+- `docs/orchestration-and-evaluation.md` — orchestrator/worker/evaluator guidance
+- `docs/skill-structure.md` — map of the full skill and where to look
+- `examples/` — ready-to-copy prompt examples
+- `assets/social-preview.svg` — shareable repo preview image
+- `mkdocs.yml` — lightweight docs-site structure
+- `LICENSE` — MIT license
 
 ## Best use cases
 
@@ -97,3 +124,4 @@ Use this repo when you want to:
 - `SKILL.md` is the authoritative source in this repo.
 - The `docs/` files are curated entry points and summaries, not replacements.
 - MIT was added as the default repo license for broad reuse.
+- If you want to publish a GitHub social preview image in repo settings, use `assets/social-preview.svg` as the source artwork or export it to PNG first.
